@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161376346325",
+    "project_id": "flutter-project-elearning",
+    "storage_bucket": "flutter-project-elearning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161376346325:android:e9eef8068dd4f14ea8425c",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEqW-TsqhSQnCk1E56I2kBkhjQDOW6-rM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
